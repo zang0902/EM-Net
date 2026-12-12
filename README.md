@@ -40,6 +40,9 @@ python setup.py install
 # Install mamba
 cd ../mamba
 pip install -e .
+
+# Return to the repository root before running the scripts
+cd ..
 ```
 
 ## Usage
@@ -63,7 +66,7 @@ Main directories and files are listed below:
 │   ├── calc_params_flops.sh
 │   ├── test_synapse.sh
 │   └── train_synapse.sh
-├── train.py  
+├── trainer.py
 ├── test.py  
 └── main.py  
 ```
